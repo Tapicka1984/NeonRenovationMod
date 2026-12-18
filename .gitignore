@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+__pycache__/
+*.user
+*.log
+BepInEx/plugins/NeonRenovationMod/saves/
+BepInEx/plugins/NeonRenovationMod/sprites/
+BepInEx/plugins/NeonRenovationMod/sprites.pack
+BepInEx/plugins/NeonRenovationMod/flats/*/plan.jpg
